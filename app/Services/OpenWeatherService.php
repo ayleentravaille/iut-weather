@@ -76,7 +76,7 @@ class OpenWeatherService
     private function client(): PendingRequest
     {
         return Http::baseUrl(self::BASE_URL)
-            ->withQueryParameters(['appid' => config('services.openweather.key')])
+            ->withQueryParameters(['appid' => env('OPENWEATHER_API_KEY')])
             ->timeout(10)
             ->throw();
     }
