@@ -36,7 +36,7 @@ return [
     ],
 
     'openweather' => [
-        'key' => env('OPENWEATHER_API_KEY'),
+        'key' => env('services.openweather.key'),
     ],
 
 ];
